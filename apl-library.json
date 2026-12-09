@@ -1,20 +1,20 @@
 {
-  "name": "meld3",
-  "package": "meld3",
-  "version": "1.0.0",
-  "title": "مكتبة meld3 — مكتبة meld3 للغة APL للغة APL",
-  "description": "مكتبة meld3 للغة APL. كلمات عربية للغة APL تلف حزمة meld3.",
-  "entry": "meld3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meld3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meld3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meld3"
+ "name": "meld3",
+ "package": "meld3",
+ "version": "1.0.0",
+ "title": "مكتبة meld3 للغة APL",
+ "description": "مكتبة meld3 للغة APL. كلمات عربية للغة APL تلف حزمة meld3.",
+ "entry": "meld3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meld3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meld3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meld3"
 }
